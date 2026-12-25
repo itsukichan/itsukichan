@@ -1,4 +1,4 @@
-# itsukichan
+# Koki Miyakubo (itsukichan)
 
 フロントエンドエンジニア / 東京
 
@@ -13,5 +13,5 @@ Web 制作が中心。最近は AI エージェントを使った個人開発も
 
 - フロントエンド: HTML / CSS / JavaScript / TypeScript / React / Next.js / Vue.js / Astro / Tailwind CSS
 - バックエンド・自動化: Node.js / Python / GitHub Actions
-- AI: Claude Code / Codex CLI
+- AI: Claude Code / Codex CLI / Gemini
 - デザイン: Figma
